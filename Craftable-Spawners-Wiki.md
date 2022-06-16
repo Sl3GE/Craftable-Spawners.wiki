@@ -33,6 +33,7 @@ Here is the list of materials/items that can be condensed:
 
 # Super Condensed Items:
 Creating super condensed items is very simple... fill all nine slots of a crafting table with your desired condensed item to a super condensed item.
+
 **Notice: Not all condensed items can be super condensed!**
 
 Here is the list of materials/items that can be super condensed:
