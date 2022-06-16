@@ -1,4 +1,4 @@
-Welcome to the Craftable-Spawners wiki!
+Welcome to the Craftable Spawners wiki!
 
 
 # Condensed Items:
