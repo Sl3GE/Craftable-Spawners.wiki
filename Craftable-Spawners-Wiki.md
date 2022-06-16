@@ -61,7 +61,7 @@ Here is the list of materials/items that can be super condensed:
 # Craftable Spawners:
 To craft spawners, you need an iron bar in the center slot of the crafting table with the corresponding condensed or super condensed items all around the iron bar.
 
-**individual crafting recipes will be added**
+**Notice: Individual crafting recipes will be added**
 
 Here is the list of craftable spawners:
 - blaze
