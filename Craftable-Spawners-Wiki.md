@@ -57,3 +57,32 @@ Here is the list of materials/items that can be super condensed:
 * snow_block
 * string
 * white_wool
+
+# Craftable Spawners:
+To craft spawners, you need an iron bar in the center slot of the crafting table with the corresponding condensed or super condensed items all around the iron bar.
+
+**individual crafting recipes will be added**
+
+Here is the list of craftable spawners:
+- blaze
+- chicken
+- cow
+- creeper
+- enderman
+- ghast
+- horse
+- iron_golem
+- pig
+- sheep
+- skeleton
+- slime
+- snowman
+- spider
+- squid
+- villager
+- witch
+- wither
+- wither_skeleton
+- zombie
+- zombified_piglin
+
